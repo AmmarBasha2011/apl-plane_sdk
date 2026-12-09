@@ -1,20 +1,20 @@
 {
-  "name": "plane_sdk",
-  "package": "plane-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة plane_sdk — مكتبة plane للغة APL للغة APL",
-  "description": "مكتبة plane للغة APL. كلمات عربية للغة APL تلف حزمة plane.",
-  "entry": "plane_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plane-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plane_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plane_sdk"
+ "name": "plane_sdk",
+ "package": "plane-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة plane_sdk للغة APL",
+ "description": "مكتبة plane للغة APL. كلمات عربية للغة APL تلف حزمة plane.",
+ "entry": "plane_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plane-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plane_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plane_sdk"
 }
